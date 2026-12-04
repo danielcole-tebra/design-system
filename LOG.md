@@ -4852,3 +4852,8 @@ Ten "Marcus Vance" text nodes outside the A4/A5/A S5 frames; `A4 Patient / list,
 ## 2026-11-24 — 48 px scrolled patient header at 900 px
 - File: ipK5Vwmpqieg8WeHhiCMJz. Added a separate local 48 px scrolled header family and 900 px comparison with the 72 px full header. Long name, optional patient alert and cached allergies remain visible; avatar, demographics and balance are retained hidden in the scrolled family.
 - Evidence: runs/2026-11-24-patient-header-scrolled/REPORT.md, record.json, comparison.png, states.png.
+
+## 2026-12-04 — Reusable design quality review draft
+- File key: not applicable; documentation only. Added an on-demand review guide and README/AGENTS links covering workflow, comprehension, states, recovery, resilience, accessibility and system fidelity.
+- Finding: the draft distinguishes observed results, reviewer judgment and missing evidence; a first trial with Daniel remains before default adoption. Research-brain context corrections are recorded separately in that vault.
+- Evidence: runs/2026-12-04-design-quality-review/REPORT.md. No Figma mutation or screenshot required.

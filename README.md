@@ -27,6 +27,7 @@ The agent must explicitly capture, inspect, and display images. A saved screensh
 | Give an agent the building rules | [AGENTS.md](AGENTS.md) |
 | Check supported components and tokens | Relevant entry in [LIBRARY.md](LIBRARY.md) |
 | Reuse an assembly pattern | Relevant entry in [COMPOSITIONS.md](COMPOSITIONS.md) |
+| Review workflow, clarity, recovery and accessibility | [Reusable design quality review — draft 1](DESIGN-QUALITY-REVIEW.md) |
 | Understand an unresolved library limitation | Linked entry in [OPEN-ISSUES.md](OPEN-ISSUES.md) |
 
 Designers can start with the exercise; the agent reads the technical references it needs. The older long-form documents and archived screens are historical evidence, not onboarding prerequisites.
