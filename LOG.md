@@ -4857,3 +4857,8 @@ Ten "Marcus Vance" text nodes outside the A4/A5/A S5 frames; `A4 Patient / list,
 - File key: not applicable; documentation only. Added an on-demand review guide and README/AGENTS links covering workflow, comprehension, states, recovery, resilience, accessibility and system fidelity.
 - Finding: the draft distinguishes observed results, reviewer judgment and missing evidence; a first trial with Daniel remains before default adoption. Research-brain context corrections are recorded separately in that vault.
 - Evidence: runs/2026-12-04-design-quality-review/REPORT.md. No Figma mutation or screenshot required.
+
+## 2026-12-05 — Populated treatment-plan quality review trial
+- File: 7kbT9KwIofNQduNz58Koen, frame 27:528. Read-only application of the design-quality draft; current 1440 px render inspected, five native control comparisons and four factual assertions passed.
+- Finding: new screen omissions/judgments are distinguished from existing open decisions; interaction execution remains unverified. Findings and screenshot live in the consuming research-brain project's current review register. No library finding or Figma mutation.
+- Evidence: runs/2026-12-05-treatment-plan-quality-review/REPORT.md; consuming project `wiki/reviews/treatment-plan-quality-2026-12-05.md` and its adjacent evidence folder.
